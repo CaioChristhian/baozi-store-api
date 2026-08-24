@@ -1,0 +1,50 @@
+BAOZI STORE - TESTES NO POSTMAN
+
+Troque SEUNOME1234567 pelo seu nome seguido do RU antes dos prints.
+
+1) POST CLIENTE
+POST http://localhost:8080/clientes
+Body > raw > JSON:
+{
+  "nome": "SEUNOME1234567",
+  "clienteDesde": "2026-08-24"
+}
+
+2) POST PRODUTO
+POST http://localhost:8080/produtos
+{
+  "nome": "Baozi Tradicional",
+  "preco": 12.50,
+  "estoque": true
+}
+
+3) POST PEDIDO
+POST http://localhost:8080/pedidos
+{
+  "clienteId": 1,
+  "produtoId": 1,
+  "quantidade": 5
+}
+
+4) GET GERAL
+GET http://localhost:8080/clientes
+GET http://localhost:8080/produtos
+GET http://localhost:8080/pedidos
+
+5) GET POR ID
+GET http://localhost:8080/clientes/1
+GET http://localhost:8080/produtos/1
+GET http://localhost:8080/pedidos/1
+
+6) DELETE
+Crie um registro extra antes de apagar, para não perder os dados principais usados no PDF.
+Exemplo:
+POST http://localhost:8080/clientes
+{
+  "nome": "ClienteExcluir",
+  "clienteDesde": "2026-08-24"
+}
+
+Se o registro receber id 2:
+DELETE http://localhost:8080/clientes/2
+Resposta esperada: HTTP 204 No Content

@@ -1,0 +1,10 @@
+/home/kuro/Atividade/src/main/java/br/com/uninter/baozistore/BaoziStoreApplication.java
+/home/kuro/Atividade/src/main/java/br/com/uninter/baozistore/controller/ClienteController.java
+/home/kuro/Atividade/src/main/java/br/com/uninter/baozistore/controller/PedidoController.java
+/home/kuro/Atividade/src/main/java/br/com/uninter/baozistore/controller/ProdutoController.java
+/home/kuro/Atividade/src/main/java/br/com/uninter/baozistore/model/Cliente.java
+/home/kuro/Atividade/src/main/java/br/com/uninter/baozistore/model/Pedido.java
+/home/kuro/Atividade/src/main/java/br/com/uninter/baozistore/model/Produto.java
+/home/kuro/Atividade/src/main/java/br/com/uninter/baozistore/repository/ClienteRepository.java
+/home/kuro/Atividade/src/main/java/br/com/uninter/baozistore/repository/PedidoRepository.java
+/home/kuro/Atividade/src/main/java/br/com/uninter/baozistore/repository/ProdutoRepository.java
